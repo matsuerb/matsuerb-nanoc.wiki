@@ -11,3 +11,7 @@ https://us02web.zoom.us/j/84427868283?pwd=SUI4aGlQTEdSaFA0a21UbFFQZDhJZz09
 ## 連絡先
 
 Matsue.rb定例会・オンラインに関する問い合わせは Slack( https://matsuerb.slack.com ) でお願いします。
+
+## チェックリスト
+
+- [ ] ふぉお
