@@ -14,4 +14,7 @@ Matsue.rb定例会・オンラインに関する問い合わせは Slack( https:
 
 ## チェックリスト
 
-- [ ] ふぉお
+- [ ] Zoomに接続する
+  - https://us02web.zoom.us/j/84427868283?pwd=SUI4aGlQTEdSaFA0a21UbFFQZDhJZz09
+- [ ] オンラインの担当者だとわかるような名前に変える
+- [ ] あしあとを残すため、Slackにノートを作成する
