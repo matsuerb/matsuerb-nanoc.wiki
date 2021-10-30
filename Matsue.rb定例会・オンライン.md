@@ -2,7 +2,7 @@
 
 ## 参加方法
 
-Matsue.rb定例会開催日の13:00から16:00に以下のURLから接続をお願いします。Zoomを利用しています。
+Matsue.rb定例会開催日の13:00から17:00に以下のURLから接続をお願いします。Zoomを利用しています。
 
 https://us02web.zoom.us/j/84427868283?pwd=SUI4aGlQTEdSaFA0a21UbFFQZDhJZz09
 
