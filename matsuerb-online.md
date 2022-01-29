@@ -62,3 +62,13 @@ Matsue.rb定例会 R03.mm あしあと
   - ...
 ---
 ```
+
+## あしあと一覧
+
+参加者の名前や、その日にやったことを「あしあと」として残しています。
+
+- 2022/01: https://slack-files.com/TQZDDQDUP-F030UL4R6F6-0c848b2d50
+- 2021/12: https://slack-files.com/TQZDDQDUP-F02R11506AG-7101220467
+- 2021/11: https://slack-files.com/TQZDDQDUP-F02N2N9GH1Q-00f26b5ef1
+- 2021/10: https://slack-files.com/TQZDDQDUP-F02KMCBMHQT-b4777c516c
+
