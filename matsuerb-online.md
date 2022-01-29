@@ -72,4 +72,5 @@ Matsue.rb定例会 R03.mm あしあと
 - 2021/11: https://slack-files.com/TQZDDQDUP-F02N2N9GH1Q-00f26b5ef1
 - 2021/10: https://slack-files.com/TQZDDQDUP-F02KMCBMHQT-b4777c516c
 - 2021/09: https://slack-files.com/TQZDDQDUP-F02FMJN8HNE-25b8d46a4a
+- 2021/08: https://slack-files.com/TQZDDQDUP-F02CG2RC2LE-8dff9ef094
 
