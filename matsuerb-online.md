@@ -68,7 +68,7 @@ Matsue.rb定例会 R03.mm あしあと
 
 参加者の名前や、その日にやったことを「あしあと」として残しています。
 
-- 2022/05: https://matsuerb.slack.com/files/TQZDDQDUP/F03J2FSNUF2
+- 2022/05: https://slack-files.com/TQZDDQDUP-F03J2FSNUF2-e9753361ce
 - 2022/04: https://slack-files.com/TQZDDQDUP-F03CQDD6VL4-59c64dd577
 - 2022/03: https://slack-files.com/TQZDDQDUP-F038L91B9JS-012707e4dc
 - 2022/02: https://slack-files.com/TQZDDQDUP-F034L0UFREJ-1afc4bcbbf
