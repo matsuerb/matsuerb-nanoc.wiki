@@ -16,4 +16,8 @@ Scratchでkoch曲線を描く。
 
 haruto
 rubyでWEBエンジニアやってます
+
+室濱
+rubyでWEBエンジニアしてます。今日はrspecの勉強しますー
+
 ```
