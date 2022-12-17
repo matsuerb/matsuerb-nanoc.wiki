@@ -18,6 +18,6 @@ haruto
 rubyでWEBエンジニアやってます
 
 室濱
-rubyでWEBエンジニアしてます。今日はrspecの勉強しますー
-
+rubyでWEBエンジニアしてます。
+rspecの勉強とビジコンの資料かきますー
 ```
