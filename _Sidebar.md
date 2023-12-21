@@ -1,6 +1,7 @@
 * [[matsuerb online]]
 * [[松江オープンソースラボ予約方法]]
 * Matsue.rb定例会 あしあと
+  * [[Matsue.rb定例会-R05.12-あしあと]]
   * [[Matsue.rb定例会-R05.11-あしあと]]
   * [[Matsue.rb定例会-R05.10-あしあと]]
   * [[Matsue.rb定例会-R05.08-あしあと]]
