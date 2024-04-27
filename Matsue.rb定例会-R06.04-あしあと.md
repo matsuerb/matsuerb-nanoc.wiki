@@ -31,6 +31,10 @@
     * Ruby Examination
       * https://www.libertyfish.co.jp/ruby/ruby_examination/
 
+* Aruduino でアセンブラ
+  * Aruduino に内蔵の LED を点滅するアセンブラを進藤さんに教えていただいた
+     * アセンブラで Aruduino に内蔵の LED が点滅した
+
 ## 石川
 
 * ruby gemの構造を大まかに把握する
