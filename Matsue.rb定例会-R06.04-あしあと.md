@@ -27,6 +27,9 @@
 ## takata
 * 松江市内から参加
 * Ruby技術者認定試験 Silver の勉強
+  * リバティフィッシュさんの模擬問題集 Rex の問題に取り組んだ
+    * Ruby Examination
+      * https://www.libertyfish.co.jp/ruby/ruby_examination/
 
 ## 石川
 
