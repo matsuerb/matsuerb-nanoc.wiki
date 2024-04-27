@@ -23,3 +23,8 @@
 * Matsue.rb定例会の公式サイトの更新作業
 
 ## takata
+
+## 石川
+
+* ruby gemの構造を大まかに把握する
+* Code Party RubyKaigi 2024 Day 2に行くので前回とかどんな感じだったか見る
