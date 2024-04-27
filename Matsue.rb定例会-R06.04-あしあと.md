@@ -42,3 +42,9 @@
 ## yata
 
 * ポートフォリオ作成の続き（docker installから）
+
+## 細田祐未
+
+* Duolingoで英語学習
+* progeteで学習
+* メタバース交流会の企画のため調査
