@@ -28,3 +28,7 @@
 
 * ruby gemの構造を大まかに把握する
 * [Code Party RubyKaigi 2024 Day 2](https://andpad.connpass.com/event/315564/) に参加予定なので前回とかどんな感じだったか見る
+
+## @mitsuaki1229
+
+* 大規模言語モデルを使いこなすためのプロンプトエンジニアリングの教科書を読んでる
