@@ -21,6 +21,8 @@
 ## 佐田明弘
 
 * Matsue.rb定例会の公式サイトの更新作業
+* smalruby3-develop の構築手順の実施
+   * https://github.com/smalruby/smalruby3-develop
 
 ## takata
 * 松江市内から参加
