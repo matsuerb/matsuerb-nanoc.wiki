@@ -37,8 +37,8 @@
 
 ## 石川
 
-* ruby gemの構造を大まかに把握する
-* [Code Party RubyKaigi 2024 Day 2](https://andpad.connpass.com/event/315564/) に参加予定なので前回とかどんな感じだったか見る
+* RubyKaigi 2024のまつもとさんのキーノートレポート書く
+* 
 
 ## 伊原
 
