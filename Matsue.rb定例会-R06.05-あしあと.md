@@ -27,13 +27,11 @@
 ## takata
 * 松江市内から参加
 * Ruby技術者認定試験 Silver の勉強
-  * リバティフィッシュさんの模擬問題集 Rex の問題に取り組んだ
-    * Ruby Examination
-      * https://www.libertyfish.co.jp/ruby/ruby_examination/
-
-* Aruduino でアセンブラ
-  * Aruduino に内蔵の LED を点滅するアセンブラを進藤さんに教えていただいた
-     * アセンブラで Aruduino に内蔵の LED が点滅した
+  * 「Ruby 技術者認定試験 公式ガイド」を斜め読みした
+ 
+* Aruduino のプログラミング
+  * 進藤さんにスピーカーを鳴らすサンプルプログラムを教えていただいた
+     * スピーカーからメロディが鳴った
 
 ## 石川
 
