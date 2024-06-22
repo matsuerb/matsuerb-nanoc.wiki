@@ -28,7 +28,7 @@
 * 松江市内から参加
 * Ruby技術者認定試験 Silver の勉強
   * 「最短突破 Ruby 技術者認定試験 (Silver/Gold対応) 公式テキスト」を読む
-  * Ruby技術者認定試験公式テキスト出版のお知らせ(https://www.ruby.or.jp/ja/news/20240606)
+  * "Ruby技術者認定試験公式テキスト出版のお知らせ" (https://www.ruby.or.jp/ja/news/20240606)
  
 * Aruduino のプログラミング
   * オライリーの 「Arduino を始めよう 第4版」の内容を動かす
