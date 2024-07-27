@@ -25,7 +25,9 @@
  
 ## 石川
 
-* 次回のAtCoder勉強会で教える内容決め
+* https://github.com/ishikawa999/redmine_development_docker の改善（中身がちょっと古い）
+* RedmineのシステムテストをPlaywrightで動かせないか試してみる
+* やることなくなったらAtCoderの過去問解き
 
 ## 細田祐未
 
