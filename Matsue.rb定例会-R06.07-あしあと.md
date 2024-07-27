@@ -55,3 +55,9 @@
 
 * ポートフォリオ作成の続き
  * RailsAPIとReactの疎通部分
+
+## takata
+
+ * 松江から参加
+ * Arduino で LED をオンオフする
+   * オライリーの『Arduino をはじめよう 第4版』を参考にする
