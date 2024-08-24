@@ -22,6 +22,7 @@
 
 * Matsue.rb定例会の公式サイトの更新作業
 * RedmineのPluginの作業
+* Matsue.rbやRedmineのロゴのQuineをGistにアップロードする作業
 
 ## 細田祐未
 
