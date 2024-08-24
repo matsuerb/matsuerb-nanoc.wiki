@@ -39,7 +39,5 @@
 ## takata
 
  * 松江から参加
- * やること
-   * www.ruby-lang.org のニュースの翻訳
- * やったこと
-   * 
+ * やること、やったこと
+   * www.ruby-lang.org のニュースの翻訳作業
