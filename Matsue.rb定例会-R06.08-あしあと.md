@@ -22,12 +22,6 @@
 
 * Matsue.rb定例会の公式サイトの更新作業
 * RedmineのPluginの作業
- 
-## 石川
-
-* https://github.com/ishikawa999/redmine_development_docker の改善（中身がちょっと古い）
-* RedmineのシステムテストをPlaywrightで動かせないか試してみる
-* やることなくなったらAtCoderの過去問解き
 
 ## 細田祐未
 
