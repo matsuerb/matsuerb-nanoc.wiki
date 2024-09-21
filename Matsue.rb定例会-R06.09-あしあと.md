@@ -39,8 +39,8 @@
 * 
 * やること
   * https://github.com/ishikawa999/redmine_development_docker (VSCodeのdevcontainerでRedmineを動かす開発環境) をRuby3.3でうごくようにする
-  => できた。Linux ARM用の手順でインストールしていたのをLinux x86用に変えたらOK。
-  => ついでに、Redmineの.gitignoreに.vscodeを足すパッチをRedmine.orgに提出した https://www.redmine.org/issues/41287
+    * => できた。Linux ARM用の手順でインストールしていたのをLinux x86用に変えたらOK。
+    * => ついでに、Redmineの.gitignoreに.vscodeを足すパッチをRedmine.orgに提出した https://www.redmine.org/issues/41287
   * 松江Ruby会議11で話す準備
 
 ## つのだ
