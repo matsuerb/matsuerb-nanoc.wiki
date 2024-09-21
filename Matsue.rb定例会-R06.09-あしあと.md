@@ -21,8 +21,7 @@
 ## 佐田明弘
 
 * Matsue.rb定例会の公式サイトの更新作業
-* RedmineのPluginの作業
-* Matsue.rbやRedmineのロゴのQuineをGistにアップロードする作業
+* ruby.wasmとp5.jsについて確認
 
 ## 進藤元明
 * 米子から参加です。
