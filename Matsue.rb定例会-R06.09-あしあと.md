@@ -54,3 +54,9 @@
 * はじめまして、鳥取市から来ました。
 * やること
   * rails で使う[自作 gem](https://github.com/hamajyotan/active_record_compose) のメンテナンスなどを予定
+
+## ほそだ
+
+* 松江から参加
+* やること
+　* Duolingoで英語学習
