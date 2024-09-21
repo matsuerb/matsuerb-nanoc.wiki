@@ -35,3 +35,10 @@
  * 松江から参加
  * やること、やったこと
    * www.ruby-lang.org のニュースの翻訳作業
+
+## いしかわ
+
+* 
+* やること
+  * https://github.com/ishikawa999/redmine_development_docker (VSCodeのdevcontainerでRedmineを動かす開発環境) をRuby3.3でうごくようにする
+  * 松江Ruby会議11で話す準備
