@@ -59,4 +59,4 @@
 
 * 松江から参加
 * やること
-　* Duolingo
+* Duolingo
