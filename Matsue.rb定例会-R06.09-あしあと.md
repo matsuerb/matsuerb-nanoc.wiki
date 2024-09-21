@@ -41,3 +41,9 @@
 * やること
   * https://github.com/ishikawa999/redmine_development_docker (VSCodeのdevcontainerでRedmineを動かす開発環境) をRuby3.3でうごくようにする
   * 松江Ruby会議11で話す準備
+
+## つのだ
+
+* 松江から参加
+* やること
+　* 仕事のリポジトリのソースコードを読む
