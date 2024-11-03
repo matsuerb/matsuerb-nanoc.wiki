@@ -44,9 +44,12 @@
 
 ## さかぐち
 
-* はじめまして、鳥取市から来ました。
+* 鳥取市から来ました。
 * やること
-  * rails で使う[自作 gem](https://github.com/hamajyotan/active_record_compose) のメンテナンスなどを予定
+  * rails で使う[自作 gem](https://github.com/hamajyotan/active_record_compose) の version を一つ上げる
+    * ちなみに前回参加の [成果](https://dev.to/hamajyotan/smart-way-to-update-multiple-models-simultaneously-in-rails-51b6) 出しました
+  * CSM の試験を受けようと思うのであらためて [スクラムガイド](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Japanese.pdf) の読書
+  * なにか Rails のブログ記事の案を練る
 
 ## ほそだ
 
