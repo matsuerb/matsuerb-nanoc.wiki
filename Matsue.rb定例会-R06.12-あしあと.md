@@ -39,7 +39,7 @@
 ## いしかわ
 
 * やること
-  * 今年の秋の応用情報技術者試験の午後3問（素数を列挙するアルゴリズム）が解けなかったので、Rubyに書き換えたりしながらもう一度解いてみる
+  * Kaigi on Railsのアーカイブを見る https://www.youtube.com/watch?v=ZUtRyHeLq4M&list=PLiBdJz0juoHC9hBr_Cce38yX4ANimvLOK
 
 ## さかぐち
 
