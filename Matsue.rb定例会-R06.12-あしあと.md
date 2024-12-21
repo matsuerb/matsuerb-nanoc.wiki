@@ -26,7 +26,7 @@
 ## 進藤元明
 
 * 米子から参加です。
-* "Conquer"のターンの入力フォームをコーディング。（今月も続き）
+* "Conquer"のターンをコーディング。（今月も続き）
 * 高田さんがarduinoを構いだせば、アセンブリ言語のアドバイスをする予定。
 
 ## takata
@@ -45,10 +45,8 @@
 
 * 鳥取市から来ました。
 * やること
-  * rails で使う[自作 gem](https://github.com/hamajyotan/active_record_compose) の version を一つ上げる
-    * ちなみに前回参加の [成果](https://dev.to/hamajyotan/smart-way-to-update-multiple-models-simultaneously-in-rails-51b6) 出しました
-  * CSM の試験を受けようと思うのであらためて [スクラムガイド](https://scrumguides.org/docs/scrumguide/v2020/2020-Scrum-Guide-Japanese.pdf) の読書
-  * なにか Rails のブログ記事の案を練る
+  * RWC2024 で rbs へのモチベーションが上がったので rbs の調べごとや vscode での体験を得てみる
+  * 長年 rspec を使っていたけど minitest での書き味を得るためにさわってみる
 
 ## ほそだ
 
