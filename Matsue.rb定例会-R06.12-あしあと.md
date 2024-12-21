@@ -33,7 +33,6 @@
 
  * 松江から参加です。
  * やること、やったこと
-   * www.ruby-lang.org の news を翻訳する
    * [ARMで学ぶ アセンブリ言語入門](https://www.c-r.com/book/detail/927)を読む
 
 ## いしかわ
