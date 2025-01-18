@@ -37,7 +37,7 @@
 ## いしかわ
 
 * やること
-  * Kaigi on Railsのアーカイブを見る https://www.youtube.com/watch?v=ZUtRyHeLq4M&list=PLiBdJz0juoHC9hBr_Cce38yX4ANimvLOK
+  * Kaigi on Railsのアーカイブを見る 続き https://www.youtube.com/watch?v=ZUtRyHeLq4M&list=PLiBdJz0juoHC9hBr_Cce38yX4ANimvLOK
 
 ## さかぐち
 
