@@ -40,6 +40,7 @@
 
 * やること
   * Kaigi on Railsのアーカイブを見る 続き https://www.youtube.com/watch?v=ZUtRyHeLq4M&list=PLiBdJz0juoHC9hBr_Cce38yX4ANimvLOK
+  * https://github.com/rails/rails/blob/main/activemodel/lib/active_model/attributes.rb
 
 ## さかぐち
 
