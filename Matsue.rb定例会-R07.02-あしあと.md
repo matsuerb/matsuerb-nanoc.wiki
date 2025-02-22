@@ -31,5 +31,5 @@
 
 ## 山﨑
 
-* 松江から参加
+* リモート参加です
 * やること 事務作業、時間があれば[codingame](https://www.codingame.com/start/)
