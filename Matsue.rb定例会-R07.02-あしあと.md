@@ -24,10 +24,10 @@
 
 ## さかぐち
 
-* 今回は鳥取市からリモート参加です
+* 今回は鳥取市からリモート参加です、雪すごいです。
 * やること
-  * [自作 gem](https://github.com/hamajyotan/active_record_compose) の README がわかりにくいところを直したりする
-  * スクラムマスター試験を受けると言い続けて数ヶ月経っているので本当に受験 (する気持ちだけはある)
+  * [自作 gem](https://github.com/hamajyotan/active_record_compose) を使った Rails アプリケーションサンプルを整備
+  * 自身のポートフォリオサイト作ろうと考えてるのでそのアイデアや内容についてブレスト
 
 ## 山﨑
 
