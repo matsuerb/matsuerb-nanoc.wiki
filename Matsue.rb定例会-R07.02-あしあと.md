@@ -34,3 +34,10 @@
 
 * リモート参加です
 * やること 事務作業、時間があれば[codingame](https://www.codingame.com/start/)
+
+## たかおさん
+
+* @takaokouji
+* 現地参加です。
+* 今日は スモウルビーのメッシュ機能の改良を行います。
+  * 具体的には、SkyWayの最新版に対応させます！https://skyway.ntt.com/
