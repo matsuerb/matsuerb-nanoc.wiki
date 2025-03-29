@@ -20,11 +20,12 @@
 
 ## さかぐち
 
-WIP
-
-* ...
+* [@hamajyotan](https://github.com/hamajyotan)
+* バイク移動できる季節になってうれしいです :bike::dash:
 * やること
-  * [自作 gem](https://github.com/hamajyotan/active_record_compose) を使った Rails アプリケーションサンプルを整備
+  * [自作 gem](https://github.com/hamajyotan/active_record_compose) の紹介記事のセルフレビューと日本語記事の作成
+    * [お知らせ] 前回やってた、サンプルサイトができました
+      * https://github.com/hamajyotan/active_record_compose-example )
   * 自身のポートフォリオサイト作ろうと考えてるのでそのアイデアや内容についてブレスト
 
 ## たかおさん
