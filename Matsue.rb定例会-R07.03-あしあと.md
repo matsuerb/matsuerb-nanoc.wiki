@@ -45,3 +45,8 @@ WIP
 ## はら
 * @oyashiroboy
 * Webアプリの改良をしたいです
+
+## 杉村実紀
+* @Minokiti11
+* Webアプリのデバッグをします
+* [https://tactica-note.com](https://tactica-note.com)
