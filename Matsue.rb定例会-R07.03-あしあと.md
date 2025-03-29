@@ -48,5 +48,6 @@ WIP
 
 ## 杉村実紀
 * [@Minokiti11](https://github.com/Minokiti11)
-* Webアプリのデバッグをします
+* Webアプリ(Powered by Rails 8.0)の開発をします
+* 動画のマルチパートアップロードをしたい
 * [https://tactica-note.com](https://tactica-note.com)
