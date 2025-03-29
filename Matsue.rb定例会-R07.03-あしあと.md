@@ -47,6 +47,6 @@ WIP
 * Webアプリの改良をしたいです
 
 ## 杉村実紀
-* [https://github.com/Minokiti11](@Minokiti11)
+* [@Minokiti11](https://github.com/Minokiti11)
 * Webアプリのデバッグをします
 * [https://tactica-note.com](https://tactica-note.com)
