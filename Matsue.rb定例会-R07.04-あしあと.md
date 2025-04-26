@@ -31,6 +31,8 @@
   * [自作 gem のサンプルサイト](https://github.com/hamajyotan/active_record_compose-example) つくるにあたりの色々片付けなど
     * Rails を GitHub Codespaces で動かす際の Rails および GitHub それぞれの問題をバグレポートしたり
       * レポート中: https://github.com/orgs/community/discussions/156546
+        * ➡️ コメントした: https://github.com/orgs/community/discussions/156546#discussioncomment-12953427
+      * ➡️ レポートした: https://github.com/rails/devcontainer/issues/83
     * ナレッジみたいなのを zenn にポストしたり
 
 ## たかおさん
