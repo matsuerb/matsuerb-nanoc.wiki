@@ -28,7 +28,7 @@
 * 鳥取市-松江市 間って今まで遠いと思ってましたが、実は近いと気が付きました。
   * (ただし 鳥取市-松山市 間に比べれば)
 * やること
-  * [自作 gem のサインぷるサイト](https://github.com/hamajyotan/active_record_compose-example) つくるにあたりの色々片付けなど
+  * [自作 gem のサンプルサイト](https://github.com/hamajyotan/active_record_compose-example) つくるにあたりの色々片付けなど
     * Rails を GitHub Codespaces で動かす際の Rails および GitHub それぞれの問題をバグレポートしたり
     * ナレッジみたいなのを zenn にポストしたり
 
