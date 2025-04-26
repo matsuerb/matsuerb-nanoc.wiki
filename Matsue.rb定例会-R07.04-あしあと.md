@@ -25,12 +25,12 @@
 ## さかぐち
 
 * [@hamajyotan](https://github.com/hamajyotan)
-* バイク移動できる季節になってうれしいです :bike::dash:
+* 鳥取市-松江市 間って今まで遠いと思ってましたが、実は近いと気が付きました。
+  * (ただし 鳥取市-松山市 間に比べれば)
 * やること
-  * [自作 gem](https://github.com/hamajyotan/active_record_compose) の紹介記事のセルフレビューと日本語記事の作成
-    * [お知らせ] 前回やってた、サンプルサイトができました
-      * https://github.com/hamajyotan/active_record_compose-example )
-  * 自身のポートフォリオサイト作ろうと考えてるのでそのアイデアや内容についてブレスト
+  * [自作 gem のサインぷるサイト](https://github.com/hamajyotan/active_record_compose-example) つくるにあたりの色々片付けなど
+    * Rails を GitHub Codespaces で動かす際の Rails および GitHub それぞれの問題をバグレポートしたり
+    * ナレッジみたいなのを zenn にポストしたり
 
 ## たかおさん
 
