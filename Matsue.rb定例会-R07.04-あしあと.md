@@ -127,4 +127,3 @@
 * やること
   * RailsGirlsIzumo関連のタスク
   * Redmine リアクション機能の挙動を見てチケットにコメントする
-  * NotebookLMに色々情報を入れてみる
