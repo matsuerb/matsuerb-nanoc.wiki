@@ -54,7 +54,7 @@
 
 ## 伊原光明
 
-* @mitsuaki1229
+* [@mitsuaki1229](https://github.com/mitsuaki1229)
 * 神奈川県茅ヶ崎市から参加
 * GitHub Pagesで使ってるjekyllのメンテナンス。
 
