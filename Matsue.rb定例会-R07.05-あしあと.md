@@ -20,7 +20,7 @@
 
 ## 佐田明弘
 
-* VSCode の設定
+* ruby-dev の Namespace のサンプルを確認
 
 ## たかおさん
 
