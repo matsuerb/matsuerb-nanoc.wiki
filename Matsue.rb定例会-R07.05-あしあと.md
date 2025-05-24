@@ -38,8 +38,6 @@
 ## いしかわ
 
 * https://github.com/ishikawa999
-* 風邪引いていたりで3ヶ月ぶりくらいの参加です
 
 * やること
   * RailsGirlsIzumo関連のタスク
-  * Redmine リアクション機能の挙動を見てチケットにコメントする
