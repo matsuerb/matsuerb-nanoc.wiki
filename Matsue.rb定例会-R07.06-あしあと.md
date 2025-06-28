@@ -40,5 +40,11 @@
 
 * https://github.com/ishikawa999
 
+## 伊原光明
+
+- @mitsuaki1229
+- 神奈川県茅ヶ崎市からリモートで参加。
+- Claude Codeの事でも調べようかと。
+
 * やること
   * RailsGirlsIzumo関連のタスク
