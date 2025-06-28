@@ -43,7 +43,7 @@
 * https://github.com/ishikawa999
 
 * やること
-  * RailsGirlsIzumo関連のタスク
+  * RailsGirls ガイドの手順の見直し＆レイアウトが崩れて見にくいところの修正
 
 ## 山崎
 
