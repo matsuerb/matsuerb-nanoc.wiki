@@ -54,4 +54,11 @@
   * Tidy Firstという本を買ったので読書しようと思います
   * 少しだけ仕事しようと思います
 
+## さかぐち
+
+* [@hamajyotan](https://github.com/hamajyotan)
+* 天気が良いですが暑いですね。
+* やること
+  * [自作 gem](https://github.com/hamajyotan/active_record_compose) のメンテ
+  * zenn.dev に最近の知見をポストしたり
 
