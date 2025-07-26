@@ -48,3 +48,7 @@
 
 * 茅ヶ崎からリモート参加中
 * Obsidianやclaude codeなど。
+
+## 井上
+
+- Claude Code 触っています。
