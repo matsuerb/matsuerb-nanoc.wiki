@@ -62,3 +62,7 @@
   * [自作 gem](https://github.com/hamajyotan/active_record_compose) のメンテ
   * zenn.dev に最近の知見をポストしたり
 
+## うさ@伊原光明
+
+* 茅ヶ崎からリモート参加中
+* Obsidianやclaude codeなど。
