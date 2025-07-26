@@ -54,9 +54,11 @@
 - やること
   - Claude Code 触っています。
 - やったこと
-  - https://zenn.dev/ino_h/scraps/cf2d013f1ce735
   - とりあえず tasks.md を Claude Code に作らせて走らせてみた
-  - 結果は、、、現在実行中
+    - https://zenn.dev/ino_h/scraps/cf2d013f1ce735
+    - 結果が正しいのかとかとりあえずよくわからない。というところまできた
+  - Claude Code で zenn にアップデート情報の記事を書いてみた
+    - https://zenn.dev/ino_h/articles/2025-07-19-claude-latest-updates
   - Claude Code Pro でやったので Max の世界観との違いが気になる
 
 ## 高田
