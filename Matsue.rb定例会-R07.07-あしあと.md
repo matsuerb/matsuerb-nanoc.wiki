@@ -51,7 +51,13 @@
 
 ## 井上
 
-- Claude Code 触っています。
+- やること
+  - Claude Code 触っています。
+- やったこと
+  - https://zenn.dev/ino_h/scraps/cf2d013f1ce735
+  - とりあえず tasks.md を Claude Code に作らせて走らせてみた
+  - 結果は、、、現在実行中
+  - Claude Code Pro でやったので Max の世界観との違いが気になる
 
 ## 高田
 
