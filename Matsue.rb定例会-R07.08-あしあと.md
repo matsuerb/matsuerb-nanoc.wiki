@@ -56,3 +56,11 @@
 * @hiy
 * [omarchy](https://omarchy.org/)について調べてみようと思います
 * UNIXという考え方: その設計思想と哲学を読もうとおもいます！
+
+## さかぐち
+
+* [@hamajyotan](https://github.com/hamajyotan)
+* 暑くて死にそうです。
+* やること
+  * [自作 gem](https://github.com/hamajyotan/active_record_compose) の version を 1.0.0 にするか迷ってみる
+  * zenn.dev に最近の知見ポストのネタを棚卸しなど
