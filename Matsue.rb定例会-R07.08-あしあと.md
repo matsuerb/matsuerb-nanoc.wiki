@@ -42,7 +42,8 @@
 * https://github.com/ishikawa999
 
 * やること
-  * 技術トピック調べ
+  * Kaigi on Railsのスケジュールを見て、どのセッション見るか決めたり予習とかする
+  * 時間が余ったらRedmineのissueみる
 
 ## 伊原光明@うさ
 
