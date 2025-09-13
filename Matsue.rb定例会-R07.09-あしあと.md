@@ -54,3 +54,12 @@
   * MicrosoftExcel2021以降に追加された実行結果がスピルとなる関数に与えるワークシート操作に関する調査
     * RubyXLでの現象調査
       * XMLでcellのパラメータにcm, vmを含むセルを変更時に、metadataを正しく制御できてないようで、ワークシートを開いた際に破損したデータとして認識される。
+
+## 西田雄也
+
+- [@nishidayuya](https://github.com/nishidayuya)
+- やったこと
+    - rabbit.gemを見てました．
+        - https://github.com/rabbit-shocker/rabbit/issues/178 を参考にirbで音を鳴らしてみた．
+        - [過去の発表資料](https://github.com/nishidayuya/rabbit-slide-nishidayuya-2025-04-18-tokium_mybest_drinkup_at_rubykaigi2025-play_sound_on_rabbit/blob/v2025.4.18.0/dj.rb#L42-L43) でも使ってみようとした．
+        - rabbit.gemにgtk4.gemを使わせるには [環境変数RABBIT_GTKを設定する](https://github.com/rabbit-shocker/rabbit/blob/4.0.1/lib/rabbit/gtk.rb#L17-L22) ことがわかった．
