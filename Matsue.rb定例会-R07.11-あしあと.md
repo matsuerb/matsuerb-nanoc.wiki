@@ -26,7 +26,9 @@
 
 * @takaokouji
 * 現地参加です。
-* 今日は、CoderDojoしまね 松江会場を同時に行いますので、主にそちらにいます。
+* 今日は、スモウルビーの開発を行います。
+  * Google Driveとの連携に着手します。
+  * Claude CodeとのAgent Codingです。
 
 ## さかぐち
 
