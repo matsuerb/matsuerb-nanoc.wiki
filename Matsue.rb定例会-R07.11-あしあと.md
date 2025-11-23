@@ -31,9 +31,10 @@
 ## さかぐち
 
 * [@hamajyotan](https://github.com/hamajyotan)
-* ちょっとだけ暑さが収まった気がしましたがまだ暑いですね
+* 今日は車移動、寒くなってきました。
 * やること
-  * Rails World 2025 のキーノートとか色々みてみる。
+  * 職務経歴書の作成
+  * 自作 gem の[課題](https://github.com/hamajyotan/active_record_compose/issues/47)検討
 
 ## かんやま
 
