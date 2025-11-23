@@ -37,6 +37,9 @@
 * やること
   * 職務経歴書の作成
   * 自作 gem の[課題](https://github.com/hamajyotan/active_record_compose/issues/47)検討
+* 成果
+  * ぷるり作成ed. https://github.com/hamajyotan/active_record_compose/pull/50
+  * 職務経歴書も粛々と ChatGPT に手伝ってもらいつつ作成中
 
 ## かんやま
 
