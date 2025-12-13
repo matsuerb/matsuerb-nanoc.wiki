@@ -62,3 +62,9 @@
 * やること
   * Macbookを今週購入したので、環境を整える
 * 成果
+  * キーバインド変更
+  * rbenv, ruby, gemなどを最新にする
+  * textbringer, rabbitを入れる
+  * tmux, colimaなど必要なものを入れる
+  * mrbc, mruby/cVMを入れる
+    * 今回もこちらを参考にさせて頂きました: https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa
