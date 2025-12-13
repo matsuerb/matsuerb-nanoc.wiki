@@ -37,6 +37,8 @@
 * 今日は松江宿泊予定です
 * やること
   * [fizzy](https://github.com/basecamp/fizzy) のソースコードリーディング
+* 読んでいた
+  * [fizzyを読んでいる](https://github.com/user-attachments/assets/30dcdafe-770e-4ba6-8c86-6cdccd3ed232)
 
 ## 進藤元明
 
