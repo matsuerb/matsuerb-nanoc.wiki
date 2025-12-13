@@ -38,19 +38,6 @@
 * やること
   * [fizzy](https://github.com/basecamp/fizzy) のソースコードリーディング
 
-## かんやま
-
-* [@skeleton1998](https://github.com/skeleton1998)
-* 現地参加です
-* やること
-  * mruby/cに触れてみる(マイコンなどは持ってないため、とりあえずはPC上で)
-* 成果
-  * mrubyとmruby/cの環境をWSL(ubuntu)上に構築
-    * 参考にさせて頂きました: [Qiita記事](https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa)
-  * mruby/cについて記事を読ませて頂いてました。
-    * [Cで定義したものの取り込み](https://qiita.com/HirohitoHigashi/items/ee9ff4af1e552fb0fd2e)
-    * [Cppからmruby/cを呼ぶ](https://qiita.com/tsuruoka91/items/5d16d25dc206468435b2)
-
 ## 進藤元明
 
 * 米子から参加です（今月は実体）
@@ -65,3 +52,16 @@
 
 * 何やろうかなという感じ
 * 思いつくものがなければRedmineのパッチ書きます
+
+## かんやま
+
+* [@skeleton1998](https://github.com/skeleton1998)
+* 現地参加です
+* やること
+  * mruby/cに触れてみる(マイコンなどは持ってないため、とりあえずはPC上で)
+* 成果
+  * mrubyとmruby/cの環境をWSL(ubuntu)上に構築
+    * 参考にさせて頂きました: [Qiita記事](https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa)
+  * mruby/cについて記事を読ませて頂いてました。
+    * [Cで定義したものの取り込み](https://qiita.com/HirohitoHigashi/items/ee9ff4af1e552fb0fd2e)
+    * [Cppからmruby/cを呼ぶ](https://qiita.com/tsuruoka91/items/5d16d25dc206468435b2)
