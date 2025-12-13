@@ -68,3 +68,6 @@
   * tmux, colimaなど必要なものを入れる
   * mrbc, mruby/cVMを入れる
     * 今回もこちらを参考にさせて頂きました: https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa
+
+## はすみ
+* Geminiに記事を書いてもらいました https://hasumikin.com/2025/12/13/picoruby-logger.html
