@@ -53,14 +53,11 @@
 * [@skeleton1998](https://github.com/skeleton1998)
 * 現地参加です
 * やること
-  * Macbookを今週購入したので、環境を整える
+  * KosenHack用のプレゼン資料作成
+  * ハッカソンの作業環境で使いそうなmruby/cのチートシート作成
+  * 昨年までの流れから、ハッカソンのファシリ用ガイドライン作成
 * 成果
-  * キーバインド変更
-  * rbenv, ruby, gemなどを最新にする
-  * textbringer, rabbitを入れる
-  * tmux, colimaなど必要なものを入れる
-  * mrbc, mruby/cVMを入れる
-    * 今回もこちらを参考にさせて頂きました: https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa
+  * nil
 
 ## 原
 * Rubyを復習したいと思ってます
