@@ -61,3 +61,7 @@
   * tmux, colimaなど必要なものを入れる
   * mrbc, mruby/cVMを入れる
     * 今回もこちらを参考にさせて頂きました: https://qiita.com/HirohitoHigashi/items/1ed26ecfe5368b05aeaa
+
+## 原
+* Rubyを復習したいと思ってます
+* 昔書いたRubyコードを読み解いてRailsに組み込む
