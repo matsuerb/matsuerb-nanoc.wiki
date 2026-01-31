@@ -34,11 +34,9 @@
 ## さかぐち
 
 * [@hamajyotan](https://github.com/hamajyotan)
-* 今日は松江宿泊予定です
+* 鳥取市からの JR 移動は快適でした。
 * やること
-  * [fizzy](https://github.com/basecamp/fizzy) のソースコードリーディング
-* 読んでいた
-  * [fizzyを読んでいる](https://github.com/user-attachments/assets/30dcdafe-770e-4ba6-8c86-6cdccd3ed232)
+  * 自作 gem のメンテナンスとか他に出してる Pullrequest の状態をみたりします
 
 ## 進藤元明
 
