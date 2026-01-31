@@ -37,6 +37,12 @@
 * 鳥取市からの JR 移動は快適でした。
 * やること
   * 自作 gem のメンテナンスとか他に出してる Pullrequest の状態をみたりします
+* やった
+  * https://github.com/lsegal/yard/issues/1639 yard の html エクスポートすると Class List のリンクが壊れている
+    * -> 挙動を認識いただいているみたいで安心
+  * https://github.com/dtaniwaki/rack-dev-mark/pull/73 rack v3 で動かない。なお、否 Rails 環境でないと再現しない。
+    * -> 追加コメントで requested.
+  * ほか、自作 gem でのコードを手元でゴニョゴニョしていた
 
 ## 進藤元明
 
