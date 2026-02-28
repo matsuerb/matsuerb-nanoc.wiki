@@ -38,7 +38,8 @@
 
 ## 石川
 
-* https://genuary.art/ なにか作りたい
+* CodexでつかうAutomations、他の人はどんなAutomationsを設定しているか調べる
+* Redmineのパッチ書く
 
 ## 伊原光明
 
