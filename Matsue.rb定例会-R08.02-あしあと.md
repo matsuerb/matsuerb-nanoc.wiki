@@ -31,19 +31,6 @@
   * Google Driveとの連携に着手します。
   * Claude CodeとのAgent Codingです。
 
-## さかぐち
-
-* [@hamajyotan](https://github.com/hamajyotan)
-* 鳥取市からの JR 移動は快適でした。
-* やること
-  * 自作 gem のメンテナンスとか他に出してる Pullrequest の状態をみたりします
-* やった
-  * https://github.com/lsegal/yard/issues/1639 yard の html エクスポートすると Class List のリンクが壊れている
-    * -> 挙動を認識いただいているみたいで安心
-  * https://github.com/dtaniwaki/rack-dev-mark/pull/73 rack v3 で動かない。なお、否 Rails 環境でないと再現しない。
-    * -> 追加コメントで requested.
-  * ほか、自作 gem でのコードを手元でゴニョゴニョしていた
-
 ## 進藤元明
 
 * 米子から参加です（今月はon-line）
@@ -52,18 +39,3 @@
 ## 石川
 
 * https://genuary.art/ なにか作りたい
-
-## かんやま
-
-* [@skeleton1998](https://github.com/skeleton1998)
-* 現地参加です
-* やること
-  * KosenHack用のプレゼン資料作成
-  * ハッカソンの作業環境で使いそうなmruby/cのチートシート作成
-  * 昨年までの流れから、ハッカソンのファシリ用ガイドライン作成
-* 成果
-  * nil
-
-## 原
-* Rubyを復習したいと思ってます
-* 昔書いたRubyコードを読み解いてRailsに組み込む
