@@ -40,6 +40,7 @@
 
 * [@hamajyotan](https://github.com/hamajyotan)
   * https://hamajyotan.github.io/
+  * https://github.com/hamajyotan/hamajyotan.github.io
 * やっとバイク移動ができる時期が戻ってきました 🚲
 * やること
   * ちょっとした Rails チュートリアル的なコンテンツ題材を作る必要があってそれを手掛ける予定です
