@@ -40,9 +40,7 @@
 
 * [@hamajyotan](https://github.com/hamajyotan)
   * https://hamajyotan.github.io/
-  * https://github.com/hamajyotan/hamajyotan.github.io
-* やっとバイク移動ができる時期が戻ってきました 🚲
+* 春眠暁を覚えず、寝坊により鳥取から仕方なくリモート参加
 * やること
-  * ちょっとした Rails チュートリアル的なコンテンツ題材を作る必要があってそれを手掛ける予定です
-* やったこと
-  * つくりかけ https://github.com/hamajyotan/sandboxrails
+  * gem をつくるアイデアがあるのでこれのプロトタイプ作ったりしようと思います
+  * [letter_opener_web](https://github.com/fgrehm/letter_opener_web) ってメールを扱う便利なしくみがあるんですが、これをインスパイアした自分のための仕組みを考え中
