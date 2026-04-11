@@ -43,6 +43,9 @@
 * やること
   * gem をつくるアイデアがあるのでこれのプロトタイプ作ったりしようと思います
   * [letter_opener_web](https://github.com/fgrehm/letter_opener_web) ってメールを扱う便利なしくみがあるんですが、これをインスパイアした自分のための仕組みを考え中
+* 成果
+  * https://github.com/hamajyotan/sunabamail
+  * https://github.com/hamajyotan/sunabamail-app
 
 ## 高田芳和
 
