@@ -44,3 +44,9 @@
 * やること
   * gem をつくるアイデアがあるのでこれのプロトタイプ作ったりしようと思います
   * [letter_opener_web](https://github.com/fgrehm/letter_opener_web) ってメールを扱う便利なしくみがあるんですが、これをインスパイアした自分のための仕組みを考え中
+
+## 高田芳和
+
+* 松江から参加です
+* やること
+   * www.ruby-lang.org のニュースの翻訳
