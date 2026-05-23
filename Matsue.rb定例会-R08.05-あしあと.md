@@ -42,6 +42,7 @@
 
 ## 伊原光明
 
+* 神奈川県の湘南から参加
 * AIツールの検証と導入
   * ObsidianとCursorの組み合わせ
   * NotebookLMなど
