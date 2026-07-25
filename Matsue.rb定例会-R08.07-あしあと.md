@@ -39,3 +39,13 @@
 * 神奈川県の湘南から参加
 * 伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書を読む
     - https://link.amazon/B0evGJM3F
+
+## さかぐち
+
+* [@hamajyotan](https://github.com/hamajyotan)
+  * https://hamajyotan.github.io/
+* 暑いなかで鳥取市から頑張って移動して参加です 🚲💨
+* やること
+  * これを書いてる時点でノープランですが何かします (仕事してる可能性も)
+* 成果
+  * TODO: 結局なにをしたかを output
