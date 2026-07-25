@@ -8,7 +8,7 @@ Matsue.rb定例会開催日の13:00から17:00に以下のURLから接続をお�
 
 https://meet.google.com/upt-kzjh-xdi
 
-なお、Zoomの会議室にはいつでも参加できますが、上記の時間帯以外は人がいないと思います。
+なお、Meetの会議室にはいつでも参加できますが、上記の時間帯以外は人がいません、
 
 ## 流れ
 
@@ -33,8 +33,8 @@ Matsue.rb定例会・オンラインに関する問い合わせは Slack( https:
 
 ## チェックリスト
 
-- [ ] Zoomに接続する
-  - https://us02web.zoom.us/j/84427868283?pwd=SUI4aGlQTEdSaFA0a21UbFFQZDhJZz09
+- [ ] Meetに接続する
+  - https://meet.google.com/upt-kzjh-xdi
 - [ ] オンラインの担当者だとわかるような名前に変える
 - [ ] あしあとを残すため、Slackに **ポスト** を作成する
 - [ ] **ポスト** の外部共有リンクを作成し、このページ下部の一覧に追加する
