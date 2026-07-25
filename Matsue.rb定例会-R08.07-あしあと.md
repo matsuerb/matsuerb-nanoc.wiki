@@ -37,6 +37,5 @@
 ## 伊原光明
 
 * 神奈川県の湘南から参加
-* AIツールの検証と導入
-  * ObsidianとCursorの組み合わせ
-  * NotebookLMなど
+* 伝わるコードレビュー 開発チームの生産性を高める「上手な伝え方」の教科書を読む
+    - https://link.amazon/B0evGJM3F
