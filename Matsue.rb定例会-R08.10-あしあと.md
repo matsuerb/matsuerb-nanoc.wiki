@@ -29,6 +29,8 @@
   * https://hamajyotan.github.io/
 * やること
   * [自作gem](https://github.com/hamajyotan/active_record_compose) の課題を見つけたので直してみる
+* しんちょく
+  * issue : https://github.com/hamajyotan/active_record_compose/issues/77
 
 ## 高尾宏治
 
