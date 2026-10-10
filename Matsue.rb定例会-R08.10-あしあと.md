@@ -29,3 +29,8 @@
   * https://hamajyotan.github.io/
 * やること
   * [自作gem](https://github.com/hamajyotan/active_record_compose) の課題を見つけたので直してみる
+
+## 高尾宏治
+
+* スモウルビーのなにか
+  * 作成した課題がClassroomAPI errorによりgoogle classroomに共有できない。  #1175 https://github.com/smalruby/smalruby3-editor/issues/1175
