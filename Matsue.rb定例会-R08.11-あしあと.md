@@ -37,6 +37,6 @@
 * Conquerの編集
   - Conquerの操作対話のコーディングを整理します。
     - やったこと
-　　　　- class - end対応の訂正。
+　　　　- class ~ end対応の訂正。
       - main_dialog.uiを修正し、部品が望み通りに表示されるようになった。
 
