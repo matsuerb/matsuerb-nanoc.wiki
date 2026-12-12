@@ -41,3 +41,10 @@
   * RubyWorld Conference 2026の事後手続きもしたい
 * 時間があればAframeをPicoRuby.wasmから操作するライブラリの開発をしたいです
 
+## さかぐち
+
+* [@hamajyotan](https://github.com/hamajyotan)
+  * https://hamajyotan.github.io/
+  * 大遅刻
+* やること
+  * [自作gem](https://github.com/hamajyotan/active_record_compose) で AI に「バグをみつけて」と聞いたららウジャウジャ出てきたのでそれを潰す
