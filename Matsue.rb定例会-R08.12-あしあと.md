@@ -49,3 +49,6 @@
   * 大遅刻
 * やること
   * [自作gem](https://github.com/hamajyotan/active_record_compose) で AI に「バグをみつけて」と聞いたららウジャウジャ出てきたのでそれを潰す
+* しんちょく
+  * issue/pr
+    * [#99](https://github.com/hamajyotan/active_record_compose/issues/99), [#100](https://github.com/hamajyotan/active_record_compose/pull/100), [#101](https://github.com/hamajyotan/active_record_compose/pull/101)
