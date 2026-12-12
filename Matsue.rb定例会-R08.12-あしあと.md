@@ -35,3 +35,8 @@
   - Conquerのmain_dialog.uiを修正し、税収と残高を表示するようにします。
     * やったこと
 
+## itojum
+
+* RubyWorld Conference 2026の参加レポートを書こうかなと思っています
+* 時間があればAframeをPicoRuby.wasmから操作するライブラリの開発をしたいです
+
