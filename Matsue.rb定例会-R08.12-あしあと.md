@@ -38,5 +38,6 @@
 ## itojum
 
 * RubyWorld Conference 2026の参加レポートを書こうかなと思っています
+  * RubyWorld Conference 2026の事後手続きもしたい
 * 時間があればAframeをPicoRuby.wasmから操作するライブラリの開発をしたいです
 
